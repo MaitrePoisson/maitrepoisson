@@ -81,20 +81,20 @@ Les langages, outils et technologies que j'utilise le plus souvent, du code à l
 <p align="center"><b>Bases de données et infra</b></p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,wordpress,docker,aws,azure,gcp,arduino&perline=7&theme=dark">
-    <img src="https://skillicons.dev/icons?i=mysql,wordpress,docker,aws,azure,gcp,arduino&perline=7&theme=light" alt="MySQL, WordPress, Docker, AWS, Azure, Google Cloud, Arduino">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,mariadb,wordpress,docker,aws,azure,gcp,arduino&perline=8&theme=dark">
+    <img src="https://skillicons.dev/icons?i=mysql,mariadb,wordpress,docker,aws,azure,gcp,arduino&perline=8&theme=light" alt="MySQL, MariaDB, WordPress, Docker, AWS, Azure, Google Cloud, Arduino">
   </picture>
 </p>
 
 <p align="center"><b>Création 3D et contenu</b></p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=unity,blender,ps,pr&perline=4&theme=dark">
-    <img src="https://skillicons.dev/icons?i=unity,blender,ps,pr&perline=4&theme=light" alt="Unity, Blender, Photoshop, Premiere Pro">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=unity,blender,ps,pr,gimp&perline=5&theme=dark">
+    <img src="https://skillicons.dev/icons?i=unity,blender,ps,pr,gimp&perline=5&theme=light" alt="Unity, Blender, Photoshop, Premiere Pro, GIMP">
   </picture>
 </p>
 
-<p align="center"><sub>Et aussi : MariaDB · GIMP · OVH · Cisco · Canva · Tor</sub></p>
+<p align="center"><sub>Et aussi : OVH · Cisco · Canva · Tor</sub></p>
 
 <br>
 
