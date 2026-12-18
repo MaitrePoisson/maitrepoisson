@@ -1,0 +1,81 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-v2-dark.svg">
+  <img src="assets/header-v2-light.svg" width="100%" alt="MaitrePoisson : je crée des choses en Lua, et autour.">
+</picture>
+
+<br>
+
+<a href="https://youtube.com/@MaitrePoisson"><img src="assets/btn-youtube.svg" height="44" alt="Ma chaîne YouTube"></a>
+
+</div>
+
+<br>
+
+J'adore le développement et je consacre une grande partie de mon temps à créer en **Lua**.
+J'aime aussi toucher à tout ce qui gravite autour : web, bases de données, infra, 3D et création de contenu.
+
+Je balance quelques trucs ici, et si ça peut vous aider, tant mieux ! Mes créations sont aussi sur [ma chaîne YouTube](https://youtube.com/@MaitrePoisson).
+
+<br>
+
+## Projets
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MaitrePoisson/Guppy"><b>Guppy</b></a> <sub>· JavaScript</sub><br>
+      Navigateur de bureau léger et rapide, basé sur Electron : faible empreinte mémoire, bloqueur de pubs natif, navigation sans distraction.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MaitrePoisson/SyncMod"><b>SyncMod</b></a> <sub>· Java</sub><br>
+      <i>Description à venir</i>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MaitrePoisson/Realms-Res-Publica"><b>Realms-Res-Publica</b></a> <sub>· Java</sub><br>
+      <i>Description à venir</i>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MaitrePoisson/Pocket-Everything"><b>Pocket-Everything</b></a> <sub>· Java</sub><br>
+      <i>Description à venir</i>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+## Stack
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=lua,cs,java,py,js,nodejs,nextjs,php,html&perline=9&theme=dark">
+    <img src="https://skillicons.dev/icons?i=lua,cs,java,py,js,nodejs,nextjs,php,html&perline=9&theme=light" alt="Lua, C#, Java, Python, JavaScript, Node.js, Next.js, PHP, HTML">
+  </picture>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,mariadb,wordpress,docker,aws,azure,gcp,arduino&perline=8&theme=dark">
+    <img src="https://skillicons.dev/icons?i=mysql,mariadb,wordpress,docker,aws,azure,gcp,arduino&perline=8&theme=light" alt="MySQL, MariaDB, WordPress, Docker, AWS, Azure, Google Cloud, Arduino">
+  </picture>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=unity,blender,ps,pr,gimp&perline=5&theme=dark">
+    <img src="https://skillicons.dev/icons?i=unity,blender,ps,pr,gimp&perline=5&theme=light" alt="Unity, Blender, Photoshop, Premiere Pro, GIMP">
+  </picture>
+</p>
+
+<p align="center"><sub>Et aussi : OVH · Cisco · Canva · Tor</sub></p>
+
+<br>
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaitrePoisson&hide_border=true&include_all_commits=true&count_private=true&layout=compact&theme=transparent&title_color=0969da&text_color=8b949e" alt="Langages les plus utilisés">
+</p>
+
+<br>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=MaitrePoisson&color=0969da&style=flat-square&label=visiteurs" alt="Vues du profil">
+</div>
