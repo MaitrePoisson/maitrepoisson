@@ -25,41 +25,47 @@ I share some of my creations here, and if they can help you, all the better!
 
 ## Projects
 
-A few of my public projects, from a web browser to Minecraft mods and a web application.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects-banner-dark-en.svg">
+    <img width="100%" src="assets/projects-banner-light-en.svg" alt="Projects: From a web browser to Minecraft mods and a web application.">
+  </picture>
+</p>
 
-<table>
-  <tr>
-    <td colspan="2" valign="top">
-      <b>Guppy</b> <sub>· JavaScript · Desktop web browser</sub><br>
-      A lightweight, fast and privacy-focused desktop web browser built with Electron. Low memory footprint, native ad blocking and distraction-free browsing.<br>
-      <code>electron</code> <code>privacy</code> <code>adblocker</code> <code>lightweight</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>SyncMod</b> <sub>· Java · Minecraft mod</sub><br>
-      A NeoForge 1.21.1 mod that syncs a player's <code>mods</code> folder with the one on a dedicated server. Each jar is checked with SHA-256 before it is installed.<br>
-      <code>neoforge</code> <code>minecraft</code> <code>sha-256</code>
-    </td>
-    <td width="50%" valign="top">
-      <b>Realms-Res-Publica</b> <sub>· Java · Minecraft mod</sub><br>
-      A NeoForge 1.21.1 mod that turns Minecraft villagers into a living society. They take on seven roles and face crises such as famine or overpopulation.<br>
-      <code>neoforge</code> <code>minecraft</code> <code>villagers</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Pocket-Everything</b> <sub>· Java · Minecraft mod</sub><br>
-      A NeoForge 1.21.1 mod to capture, carry and release any mob or villager with all its properties intact. It can also carry a chest or a Create toolbox with its contents.<br>
-      <code>neoforge</code> <code>minecraft</code> <code>create</code>
-    </td>
-    <td width="50%" valign="top">
-      <b>notepro-bts</b> <sub>· PHP · Web application</sub><br>
-      A Symfony web application to manage grades, with professor and student roles. It is built with Doctrine, Twig and Docker.<br>
-      <code>symfony</code> <code>doctrine</code> <code>twig</code> <code>docker</code>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects-guppy-dark-en.svg">
+    <img width="100%" src="assets/projects-guppy-light-en.svg" alt="Guppy, JavaScript · Desktop web browser. A lightweight, fast and privacy-focused desktop web browser built with Electron. Low memory footprint, native ad blocking and distraction-free browsing. Keywords: electron, privacy, adblocker, lightweight.">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects-syncmod-dark-en.svg">
+    <img width="100%" src="assets/projects-syncmod-light-en.svg" alt="SyncMod, Java · Minecraft mod. A NeoForge 1.21.1 mod that syncs a player's mods folder with the one on a dedicated server. Each jar is checked with SHA-256 before it is installed. Keywords: neoforge, minecraft, sha-256.">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects-realms-dark-en.svg">
+    <img width="100%" src="assets/projects-realms-light-en.svg" alt="Realms-Res-Publica, Java · Minecraft mod. A NeoForge 1.21.1 mod that turns Minecraft villagers into a living society. They take on seven roles and face crises such as famine or overpopulation. Keywords: neoforge, minecraft, villagers.">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects-pocket-dark-en.svg">
+    <img width="100%" src="assets/projects-pocket-light-en.svg" alt="Pocket-Everything, Java · Minecraft mod. A NeoForge 1.21.1 mod to capture, carry and release any mob or villager with all its properties intact. It can also carry a chest or a Create toolbox with its contents. Keywords: neoforge, minecraft, create.">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects-notepro-dark-en.svg">
+    <img width="100%" src="assets/projects-notepro-light-en.svg" alt="notepro-bts, PHP · Web application. A Symfony web application to manage grades, with professor and student roles. It is built with Doctrine, Twig and Docker. Keywords: symfony, doctrine, twig, docker.">
+  </picture>
+</p>
 
 <br>
 

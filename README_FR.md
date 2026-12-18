@@ -25,41 +25,47 @@ Je partage quelques-unes de mes créations ici, et si elles peuvent vous aider, 
 
 ## Projets
 
-Quelques-uns de mes projets publics, d'un navigateur web à des mods Minecraft et une application web.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects-banner-dark-fr.svg">
+    <img width="100%" src="assets/projects-banner-light-fr.svg" alt="Projets: D'un navigateur web à des mods Minecraft et une application web.">
+  </picture>
+</p>
 
-<table>
-  <tr>
-    <td colspan="2" valign="top">
-      <b>Guppy</b> <sub>· JavaScript · Navigateur web de bureau</sub><br>
-      Un navigateur web de bureau léger, rapide et respectueux de la vie privée, construit avec Electron. Faible empreinte mémoire, blocage natif des publicités et navigation sans distraction.<br>
-      <code>electron</code> <code>vie privée</code> <code>bloqueur de pubs</code> <code>léger</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>SyncMod</b> <sub>· Java · Mod Minecraft</sub><br>
-      Un mod NeoForge 1.21.1 qui synchronise le dossier <code>mods</code> d'un joueur avec celui d'un serveur dédié. Chaque jar est vérifié avec SHA-256 avant d'être installé.<br>
-      <code>neoforge</code> <code>minecraft</code> <code>sha-256</code>
-    </td>
-    <td width="50%" valign="top">
-      <b>Realms-Res-Publica</b> <sub>· Java · Mod Minecraft</sub><br>
-      Un mod NeoForge 1.21.1 qui transforme les villageois de Minecraft en une société vivante. Ils prennent sept rôles et affrontent des crises comme la famine ou la surpopulation.<br>
-      <code>neoforge</code> <code>minecraft</code> <code>villageois</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Pocket-Everything</b> <sub>· Java · Mod Minecraft</sub><br>
-      Un mod NeoForge 1.21.1 pour capturer, transporter et relâcher n'importe quel mob ou villageois avec toutes ses propriétés intactes. Il peut aussi transporter un coffre ou une boîte à outils Create avec son contenu.<br>
-      <code>neoforge</code> <code>minecraft</code> <code>create</code>
-    </td>
-    <td width="50%" valign="top">
-      <b>notepro-bts</b> <sub>· PHP · Application web</sub><br>
-      Une application web Symfony pour gérer les notes, avec des rôles de professeur et d'étudiant. Elle est construite avec Doctrine, Twig et Docker.<br>
-      <code>symfony</code> <code>doctrine</code> <code>twig</code> <code>docker</code>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects-guppy-dark-fr.svg">
+    <img width="100%" src="assets/projects-guppy-light-fr.svg" alt="Guppy, JavaScript · Navigateur web de bureau. Un navigateur web de bureau léger, rapide et respectueux de la vie privée, construit avec Electron. Faible empreinte mémoire, blocage natif des publicités et navigation sans distraction. Mots-clés : electron, vie privée, bloqueur de pubs, léger.">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects-syncmod-dark-fr.svg">
+    <img width="100%" src="assets/projects-syncmod-light-fr.svg" alt="SyncMod, Java · Mod Minecraft. Un mod NeoForge 1.21.1 qui synchronise le dossier mods d'un joueur avec celui d'un serveur dédié. Chaque jar est vérifié avec SHA-256 avant d'être installé. Mots-clés : neoforge, minecraft, sha-256.">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects-realms-dark-fr.svg">
+    <img width="100%" src="assets/projects-realms-light-fr.svg" alt="Realms-Res-Publica, Java · Mod Minecraft. Un mod NeoForge 1.21.1 qui transforme les villageois de Minecraft en une société vivante. Ils prennent sept rôles et affrontent des crises comme la famine ou la surpopulation. Mots-clés : neoforge, minecraft, villageois.">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects-pocket-dark-fr.svg">
+    <img width="100%" src="assets/projects-pocket-light-fr.svg" alt="Pocket-Everything, Java · Mod Minecraft. Un mod NeoForge 1.21.1 pour capturer, transporter et relâcher n'importe quel mob ou villageois avec toutes ses propriétés intactes. Il peut aussi transporter un coffre ou une boîte à outils Create avec son contenu. Mots-clés : neoforge, minecraft, create.">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects-notepro-dark-fr.svg">
+    <img width="100%" src="assets/projects-notepro-light-fr.svg" alt="notepro-bts, PHP · Application web. Une application web Symfony pour gérer les notes, avec des rôles de professeur et d'étudiant. Elle est construite avec Doctrine, Twig et Docker. Mots-clés : symfony, doctrine, twig, docker.">
+  </picture>
+</p>
 
 <br>
 
