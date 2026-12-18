@@ -65,25 +65,41 @@ A few of my public projects, from a web browser to Minecraft mods and a web appl
 
 ## Stack
 
-The languages, tools and technologies I work with, from code to content creation.
+As a Master's student, here is what I use day to day and what I am still learning, from code to content creation.
 
-<p align="center"><b>Languages and web</b></p>
+<p align="center"><b>Languages</b><br><sub>Where I write most of my code, Lua first.</sub></p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=lua,cs,java,py,js,nodejs,nextjs,php,html&perline=9&theme=dark">
-    <img src="https://skillicons.dev/icons?i=lua,cs,java,py,js,nodejs,nextjs,php,html&perline=9&theme=light" alt="Lua, C#, Java, Python, JavaScript, Node.js, Next.js, PHP, HTML">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=lua,cs,java,py,js,php&perline=6&theme=dark">
+    <img src="https://skillicons.dev/icons?i=lua,cs,java,py,js,php&perline=6&theme=light" alt="Lua, C#, Java, Python, JavaScript, PHP">
   </picture>
 </p>
 
-<p align="center"><b>Databases and infrastructure</b></p>
+<p align="center"><b>Web</b><br><sub>Pages, servers and sites.</sub></p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,wordpress,docker,aws,azure,gcp,arduino&perline=7&theme=dark">
-    <img src="https://skillicons.dev/icons?i=mysql,wordpress,docker,aws,azure,gcp,arduino&perline=7&theme=light" alt="MySQL, WordPress, Docker, AWS, Azure, Google Cloud, Arduino">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,nodejs,nextjs,wordpress&perline=4&theme=dark">
+    <img src="https://skillicons.dev/icons?i=html,nodejs,nextjs,wordpress&perline=4&theme=light" alt="HTML, Node.js, Next.js, WordPress">
   </picture>
 </p>
 
-<p align="center"><b>3D and content creation</b></p>
+<p align="center"><b>Databases</b><br><sub>Where my data lives.</sub></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql&perline=1&theme=dark">
+    <img src="https://skillicons.dev/icons?i=mysql&perline=1&theme=light" alt="MySQL">
+  </picture>
+</p>
+
+<p align="center"><b>Infrastructure &amp; cloud</b><br><sub>Containers, cloud platforms and hardware.</sub></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,aws,azure,gcp,arduino&perline=5&theme=dark">
+    <img src="https://skillicons.dev/icons?i=docker,aws,azure,gcp,arduino&perline=5&theme=light" alt="Docker, AWS, Azure, Google Cloud, Arduino">
+  </picture>
+</p>
+
+<p align="center"><b>3D &amp; content</b><br><sub>Game engines, 3D, image and video.</sub></p>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=unity,blender,ps,pr&perline=4&theme=dark">
@@ -91,7 +107,7 @@ The languages, tools and technologies I work with, from code to content creation
   </picture>
 </p>
 
-<p align="center"><sub>And also: MariaDB · GIMP · OVH · Cisco · Canva · Tor</sub></p>
+<p align="center"><sub>Also: MariaDB · GIMP · OVH · Cisco · Canva · Tor</sub></p>
 
 <br>
 
