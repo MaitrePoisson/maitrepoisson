@@ -30,18 +30,25 @@ Je balance quelques trucs ici, et si ça peut vous aider, tant mieux ! Mes créa
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/MaitrePoisson/SyncMod"><b>SyncMod</b></a> <sub>· Java</sub><br>
-      <i>Description à venir</i>
+      <À COMPLÉTER : description de SyncMod>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/MaitrePoisson/Realms-Res-Publica"><b>Realms-Res-Publica</b></a> <sub>· Java</sub><br>
-      <i>Description à venir</i>
+      <À COMPLÉTER : description de Realms-Res-Publica>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/MaitrePoisson/Pocket-Everything"><b>Pocket-Everything</b></a> <sub>· Java</sub><br>
-      <i>Description à venir</i>
+      <À COMPLÉTER : description de Pocket-Everything>
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MaitrePoisson/notepro-bts"><b>notepro-bts</b></a> <sub>· PHP</sub><br>
+      <À COMPLÉTER : description de notepro-bts>
+    </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
