@@ -125,3 +125,26 @@ Un aperçu de mon activité sur GitHub : contributions, langages les plus utilis
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=MaitrePoisson&color=0969da&style=flat-square&label=visiteurs" alt="Vues du profil">
 </div>
+
+<br>
+
+## Contact & liens
+
+Un projet, une question, une idée à partager ? Retrouvez-moi ici.
+
+<p align="center">
+  <a href="https://github.com/MaitrePoisson"><img src="assets/btn-github.svg" height="44" alt="Mon profil GitHub"></a>
+  <a href="https://youtube.com/@MaitrePoisson"><img src="assets/btn-youtube.svg" height="44" alt="Ma chaîne YouTube"></a>
+</p>
+
+<p align="center">
+  <a href="#"><img src="assets/btn-email.svg" height="44" alt="Mon adresse e-mail"></a>
+  <a href="#"><img src="assets/btn-linkedin.svg" height="44" alt="Mon profil LinkedIn"></a>
+  <a href="#"><img src="assets/btn-portfolio.svg" height="44" alt="Mon portfolio"></a>
+</p>
+
+<p align="center"><sub>E-mail : <À COMPLÉTER : adresse e-mail professionnelle> · LinkedIn : <À COMPLÉTER : URL du profil LinkedIn> · Portfolio : <À COMPLÉTER : URL du portfolio></sub></p>
+
+<br>
+
+<p align="center"><sub>Merci de votre visite, et à bientôt sur GitHub et YouTube !</sub></p>
