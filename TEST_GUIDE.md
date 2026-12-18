@@ -16,7 +16,7 @@ GitHub › Settings › Appearance › Theme mode : tester **Light default** pui
 À contrôler dans chaque thème et chaque langue :
 
 1. L'en-tête et la bannière « GitHub Statistics » / « Statistiques GitHub » sont lisibles, sans fond blanc ou noir qui jure, avec les mêmes couleurs et bords arrondis.
-2. Les cinq cartes de projets (Guppy en pleine largeur, puis la grille 2×2) sont pleines : aucune cellule vide, aucun texte coupé.
+2. La section « Projects » / « Projets » est une bannière de titre suivie de cinq bannières pleine largeur (Guppy, Notepro, Pocket, Realms, SyncMod) dans le même style que les statistiques : nom, langage, type, description et mots-clés lisibles, aucun texte coupé ni débordant, aucun tableau, aucun lien. Les libellés sont dans la langue du fichier.
 3. Les icônes de la Stack, rangées par catégorie, sont visibles (aucune icône noire sur fond sombre).
 4. Sous la bannière de titre, trois bannières pleine largeur se suivent : vue d'ensemble (étoiles, commits, PR, tickets, dépôts, rang), langages (six barres en %), régularité (contributions, série actuelle, plus longue série). Même palette bleue que l'en-tête, aucun vert, texte lisible, rien qui déborde ; le compteur de vues « Views » / « Vues » s'affiche dessous. Les libellés sont dans la langue du fichier (anglais dans `README.md`, français dans `README_FR.md`).
 5. Les bannières sont **un instantané daté** (date « Updated » / « Mis à jour le » dans la bannière), pas des chiffres en direct : ils ne bougent qu'à la régénération (section 5). Aucune carte n'est demandée à un service tiers ; ni cartes `github-readme-stats` ni `streak-stats`.
@@ -39,7 +39,7 @@ bash .athanor/check.sh quick    # lint seul, plus rapide
 node .athanor/scripts/render.mjs [README.md|README_FR.md]   # captures clair/sombre dans .athanor/screenshots/
 ```
 
-Ils vérifient : aucun lien hors bascule de langue, aucun emplacement ni mot interdit, images locales présentes, URL distantes qui répondent (icônes, compteur), aucune carte de statistiques distante, quatre bannières locales dans la langue du fichier, pastille sous l'en-tête, parité des deux versions (mêmes titres, bannières, icônes, ordre), format des commits.
+Ils vérifient : aucun lien hors bascule de langue, aucun emplacement ni mot interdit, images locales présentes, URL distantes qui répondent (icônes, compteur), aucune carte de statistiques distante, les bannières locales (titres des statistiques et des projets, cinq projets) dans la langue du fichier, aucun tableau HTML dans Projets, pastille sous l'en-tête, parité des deux versions (mêmes titres, bannières, icônes, ordre), format des commits.
 
 ## 5. Régénérer les visuels
 
@@ -53,9 +53,13 @@ node tools/gen-stats.mjs              # génère les 12 bannières stats-{overvi
 node tools/gen-buttons.mjs --check    # vérifie que les fichiers sont à jour
 node tools/gen-banners.mjs --check
 node tools/gen-stats.mjs --check      # hors ligne : bannières cohérentes avec le JSON
+node tools/gen-projects.mjs           # génère les 20 bannières projects-{guppy,notepro,pocket,realms,syncmod}-{light,dark}-{en,fr}.svg depuis assets/projects-data.json
+node tools/gen-projects.mjs --check   # hors ligne : bannières cohérentes avec le JSON
 ```
 
 **Mettre les statistiques à jour** : lancer `node tools/gen-stats.mjs --fetch` puis `node tools/gen-stats.mjs`, puis valider (`git add assets/` et un commit `[DOCS] Stats - Actualiser les chiffres`). Les chiffres actuels sont ceux du **2026-12-18** (`fetched` dans `assets/stats-data.json`). Limite : le relevé n'est pas automatique (pas de tâche planifiée) et, si une source est en panne, `--fetch` garde les valeurs précédentes du JSON ; les bannières ne se mettent donc à jour que lorsque vous relancez ces deux commandes.
+
+**Modifier un projet** : éditer `assets/projects-data.json` (nom, langage, type, description et mots-clés EN/FR), lancer `node tools/gen-projects.mjs`, mettre à jour le texte `alt` correspondant dans `README.md` et `README_FR.md` (le lint et la parité le vérifient), puis valider `assets/` et les README. Les bannières de titre `projects-banner-*` viennent de `node tools/gen-banners.mjs`.
 
 Les en-têtes français `header-v2-light.svg` et `header-v2-dark.svg` sont les fichiers d'origine, non générés.
 
