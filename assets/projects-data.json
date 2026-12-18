@@ -1,0 +1,59 @@
+{
+  "projects": [
+    {
+      "id": "guppy",
+      "name": "Guppy",
+      "lang": "JavaScript",
+      "kind": { "en": "Desktop web browser", "fr": "Navigateur web de bureau" },
+      "desc": {
+        "en": "A lightweight, fast and privacy-focused desktop web browser built with Electron. Low memory footprint, native ad blocking and distraction-free browsing.",
+        "fr": "Un navigateur web de bureau léger, rapide et respectueux de la vie privée, construit avec Electron. Faible empreinte mémoire, blocage natif des publicités et navigation sans distraction."
+      },
+      "tags": { "en": ["electron", "privacy", "adblocker", "lightweight"], "fr": ["electron", "vie privée", "bloqueur de pubs", "léger"] }
+    },
+    {
+      "id": "syncmod",
+      "name": "SyncMod",
+      "lang": "Java",
+      "kind": { "en": "Minecraft mod", "fr": "Mod Minecraft" },
+      "desc": {
+        "en": "A NeoForge 1.21.1 mod that syncs a player's mods folder with the one on a dedicated server. Each jar is checked with SHA-256 before it is installed.",
+        "fr": "Un mod NeoForge 1.21.1 qui synchronise le dossier mods d'un joueur avec celui d'un serveur dédié. Chaque jar est vérifié avec SHA-256 avant d'être installé."
+      },
+      "tags": { "en": ["neoforge", "minecraft", "sha-256"], "fr": ["neoforge", "minecraft", "sha-256"] }
+    },
+    {
+      "id": "realms",
+      "name": "Realms-Res-Publica",
+      "lang": "Java",
+      "kind": { "en": "Minecraft mod", "fr": "Mod Minecraft" },
+      "desc": {
+        "en": "A NeoForge 1.21.1 mod that turns Minecraft villagers into a living society. They take on seven roles and face crises such as famine or overpopulation.",
+        "fr": "Un mod NeoForge 1.21.1 qui transforme les villageois de Minecraft en une société vivante. Ils prennent sept rôles et affrontent des crises comme la famine ou la surpopulation."
+      },
+      "tags": { "en": ["neoforge", "minecraft", "villagers"], "fr": ["neoforge", "minecraft", "villageois"] }
+    },
+    {
+      "id": "pocket",
+      "name": "Pocket-Everything",
+      "lang": "Java",
+      "kind": { "en": "Minecraft mod", "fr": "Mod Minecraft" },
+      "desc": {
+        "en": "A NeoForge 1.21.1 mod to capture, carry and release any mob or villager with all its properties intact. It can also carry a chest or a Create toolbox with its contents.",
+        "fr": "Un mod NeoForge 1.21.1 pour capturer, transporter et relâcher n'importe quel mob ou villageois avec toutes ses propriétés intactes. Il peut aussi transporter un coffre ou une boîte à outils Create avec son contenu."
+      },
+      "tags": { "en": ["neoforge", "minecraft", "create"], "fr": ["neoforge", "minecraft", "create"] }
+    },
+    {
+      "id": "notepro",
+      "name": "notepro-bts",
+      "lang": "PHP",
+      "kind": { "en": "Web application", "fr": "Application web" },
+      "desc": {
+        "en": "A Symfony web application to manage grades, with professor and student roles. It is built with Doctrine, Twig and Docker.",
+        "fr": "Une application web Symfony pour gérer les notes, avec des rôles de professeur et d'étudiant. Elle est construite avec Doctrine, Twig et Docker."
+      },
+      "tags": { "en": ["symfony", "doctrine", "twig", "docker"], "fr": ["symfony", "doctrine", "twig", "docker"] }
+    }
+  ]
+}
