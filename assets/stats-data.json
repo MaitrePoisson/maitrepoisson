@@ -1,0 +1,58 @@
+{
+  "user": "MaitrePoisson",
+  "fetched": "2026-12-18",
+  "overview": {
+    "stars": 0,
+    "commits": 251,
+    "prs": 2,
+    "issues": 1,
+    "contributedTo": 1,
+    "rank": "C"
+  },
+  "languages": [
+    {
+      "name": "Java",
+      "percent": 52.04,
+      "color": "#b07219"
+    },
+    {
+      "name": "JavaScript",
+      "percent": 30.2,
+      "color": "#f1e05a"
+    },
+    {
+      "name": "Rust",
+      "percent": 10.91,
+      "color": "#dea584"
+    },
+    {
+      "name": "PHP",
+      "percent": 4.65,
+      "color": "#4F5D95"
+    },
+    {
+      "name": "Twig",
+      "percent": 1.17,
+      "color": "#c1d026"
+    },
+    {
+      "name": "Shell",
+      "percent": 1.03,
+      "color": "#89e051"
+    }
+  ],
+  "streak": {
+    "totalContributions": 1120,
+    "since": "2021-02-15",
+    "current": {
+      "length": 4,
+      "start": "2026-12-15",
+      "end": "2026-12-18"
+    },
+    "longest": {
+      "length": 11,
+      "start": "2026-10-20",
+      "end": "2026-10-30"
+    }
+  }
+}
