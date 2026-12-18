@@ -28,7 +28,7 @@ I share some of my creations here, and if they can help you, all the better!
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/projects-banner-dark-en.svg">
-    <img width="100%" src="assets/projects-banner-light-en.svg" alt="Projects: From a web browser to Minecraft mods and a web application.">
+    <img width="100%" src="assets/projects-banner-light-en.svg" alt="Projects: A few of my public projects, from a web browser to Minecraft mods and a web application.">
   </picture>
 </p>
 

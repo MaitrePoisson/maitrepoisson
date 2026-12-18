@@ -18,8 +18,8 @@
 <text class="mono" x="62" y="52" font-size="15" fill="#0e9f82">~/maitrepoisson <tspan fill="#546273">$</tspan> <tspan fill="#0f1722">projects --syncmod</tspan></text>
 <text class="mono" x="1138" y="52" font-size="14" fill="#546273" text-anchor="end">Java · Minecraft mod</text>
 <text x="60" y="100" font-size="34" font-weight="800" fill="url(#ttl)" letter-spacing="-.5">SyncMod</text>
-<text x="62" y="146" font-size="21" font-weight="600" fill="#546273">A NeoForge 1.21.1 mod that syncs a player's mods folder with the one on a dedicated server.</text>
-<text x="62" y="177" font-size="21" font-weight="600" fill="#546273">Each jar is checked with SHA-256 before it is installed.</text>
+<text x="62" y="146" font-size="21" font-weight="600" fill="#546273">A NeoForge 1.21.1 mod that syncs a player's mods folder with the one on a dedicated server. Each jar</text>
+<text x="62" y="177" font-size="21" font-weight="600" fill="#546273">is checked with SHA-256 before it is installed.</text>
 <rect x="62" y="211" width="99" height="30" rx="15" fill="none" stroke="#d0d9e4"/>
 <text class="mono" x="77" y="231" font-size="14" fill="#0f1722">neoforge</text>
 <rect x="171" y="211" width="107" height="30" rx="15" fill="none" stroke="#d0d9e4"/>

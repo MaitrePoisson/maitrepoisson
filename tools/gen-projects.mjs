@@ -9,8 +9,8 @@ import { PAL, esc, frame } from './banner-frame.mjs';
 const ASSETS = join(dirname(fileURLToPath(import.meta.url)), '..', 'assets');
 const { projects } = JSON.parse(readFileSync(join(ASSETS, 'projects-data.json'), 'utf8'));
 const X0 = 62, W = 1076;
-// shortcut: largeur des lettres estimée (0,54 em, police système non mesurable ici) ; si un texte déborde à l'écran, baisser CPE ou raccourcir le texte.
-const CPE = 0.54, DESC = 21, LH = 31;
+// shortcut: largeur des lettres estimée (0,50 em, police système non mesurable ici) ; si un texte déborde à l'écran, baisser CPE ou raccourcir le texte.
+const CPE = 0.50, DESC = 21, LH = 31;
 
 const wrap = (text, size) => {
   const max = Math.floor(W / (size * CPE)), lines = [];

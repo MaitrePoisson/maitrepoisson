@@ -18,8 +18,8 @@
 <text class="mono" x="62" y="52" font-size="15" fill="#7ce3c9">~/maitrepoisson <tspan fill="#9aa7b6">$</tspan> <tspan fill="#f0f6fc">projects --notepro</tspan></text>
 <text class="mono" x="1138" y="52" font-size="14" fill="#9aa7b6" text-anchor="end">PHP · Application web</text>
 <text x="60" y="100" font-size="34" font-weight="800" fill="url(#ttl)" letter-spacing="-.5">notepro-bts</text>
-<text x="62" y="146" font-size="21" font-weight="600" fill="#9aa7b6">Une application web Symfony pour gérer les notes, avec des rôles de professeur et d'étudiant.</text>
-<text x="62" y="177" font-size="21" font-weight="600" fill="#9aa7b6">Elle est construite avec Doctrine, Twig et Docker.</text>
+<text x="62" y="146" font-size="21" font-weight="600" fill="#9aa7b6">Une application web Symfony pour gérer les notes, avec des rôles de professeur et d'étudiant. Elle est</text>
+<text x="62" y="177" font-size="21" font-weight="600" fill="#9aa7b6">construite avec Doctrine, Twig et Docker.</text>
 <rect x="62" y="211" width="90" height="30" rx="15" fill="none" stroke="#202b38"/>
 <text class="mono" x="77" y="231" font-size="14" fill="#f0f6fc">symfony</text>
 <rect x="162" y="211" width="99" height="30" rx="15" fill="none" stroke="#202b38"/>

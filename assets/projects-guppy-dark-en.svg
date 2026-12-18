@@ -18,8 +18,8 @@
 <text class="mono" x="62" y="52" font-size="15" fill="#7ce3c9">~/maitrepoisson <tspan fill="#9aa7b6">$</tspan> <tspan fill="#f0f6fc">projects --guppy</tspan></text>
 <text class="mono" x="1138" y="52" font-size="14" fill="#9aa7b6" text-anchor="end">JavaScript · Desktop web browser</text>
 <text x="60" y="100" font-size="34" font-weight="800" fill="url(#ttl)" letter-spacing="-.5">Guppy</text>
-<text x="62" y="146" font-size="21" font-weight="600" fill="#9aa7b6">A lightweight, fast and privacy-focused desktop web browser built with Electron. Low memory</text>
-<text x="62" y="177" font-size="21" font-weight="600" fill="#9aa7b6">footprint, native ad blocking and distraction-free browsing.</text>
+<text x="62" y="146" font-size="21" font-weight="600" fill="#9aa7b6">A lightweight, fast and privacy-focused desktop web browser built with Electron. Low memory footprint,</text>
+<text x="62" y="177" font-size="21" font-weight="600" fill="#9aa7b6">native ad blocking and distraction-free browsing.</text>
 <rect x="62" y="211" width="99" height="30" rx="15" fill="none" stroke="#202b38"/>
 <text class="mono" x="77" y="231" font-size="14" fill="#f0f6fc">electron</text>
 <rect x="171" y="211" width="90" height="30" rx="15" fill="none" stroke="#202b38"/>

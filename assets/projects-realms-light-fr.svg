@@ -18,8 +18,8 @@
 <text class="mono" x="62" y="52" font-size="15" fill="#0e9f82">~/maitrepoisson <tspan fill="#546273">$</tspan> <tspan fill="#0f1722">projects --realms</tspan></text>
 <text class="mono" x="1138" y="52" font-size="14" fill="#546273" text-anchor="end">Java · Mod Minecraft</text>
 <text x="60" y="100" font-size="34" font-weight="800" fill="url(#ttl)" letter-spacing="-.5">Realms-Res-Publica</text>
-<text x="62" y="146" font-size="21" font-weight="600" fill="#546273">Un mod NeoForge 1.21.1 qui transforme les villageois de Minecraft en une société vivante. Ils</text>
-<text x="62" y="177" font-size="21" font-weight="600" fill="#546273">prennent sept rôles et affrontent des crises comme la famine ou la surpopulation.</text>
+<text x="62" y="146" font-size="21" font-weight="600" fill="#546273">Un mod NeoForge 1.21.1 qui transforme les villageois de Minecraft en une société vivante. Ils prennent</text>
+<text x="62" y="177" font-size="21" font-weight="600" fill="#546273">sept rôles et affrontent des crises comme la famine ou la surpopulation.</text>
 <rect x="62" y="211" width="99" height="30" rx="15" fill="none" stroke="#d0d9e4"/>
 <text class="mono" x="77" y="231" font-size="14" fill="#0f1722">neoforge</text>
 <rect x="171" y="211" width="107" height="30" rx="15" fill="none" stroke="#d0d9e4"/>

@@ -36,8 +36,8 @@ const STATS = {
   fr: { title: 'Statistiques GitHub', legend: 'Contributions, langages et régularité, instantané daté depuis GitHub.' },
 };
 const PROJECTS = {
-  en: { title: 'Projects', legend: 'From a web browser to Minecraft mods and a web application.', cmd: 'projects' },
-  fr: { title: 'Projets', legend: "D'un navigateur web à des mods Minecraft et une application web.", cmd: 'projects' },
+  en: { title: 'Projects', legend: 'A few of my public projects, from a web browser to Minecraft mods and a web application.', cmd: 'projects' },
+  fr: { title: 'Projets', legend: "Quelques-uns de mes projets publics, d'un navigateur web à des mods Minecraft et une application web.", cmd: 'projects' },
 };
 const statsBanner = (p, t) => frame(p, { title: t.title, label: `${t.title}. ${t.legend}`, body: `<text class="mono" x="62" y="58" font-size="17" fill="${p.acc}">~/maitrepoisson <tspan fill="${p.sub}">$</tspan> <tspan fill="${p.ink}">${t.cmd || 'stats'}</tspan></text>
 <text x="60" y="116" font-size="52" font-weight="800" fill="url(#ttl)" letter-spacing="-1">${t.title}</text>

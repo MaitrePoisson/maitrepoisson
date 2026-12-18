@@ -18,9 +18,9 @@
 <text class="mono" x="62" y="52" font-size="15" fill="#7ce3c9">~/maitrepoisson <tspan fill="#9aa7b6">$</tspan> <tspan fill="#f0f6fc">projects --pocket</tspan></text>
 <text class="mono" x="1138" y="52" font-size="14" fill="#9aa7b6" text-anchor="end">Java · Mod Minecraft</text>
 <text x="60" y="100" font-size="34" font-weight="800" fill="url(#ttl)" letter-spacing="-.5">Pocket-Everything</text>
-<text x="62" y="146" font-size="21" font-weight="600" fill="#9aa7b6">Un mod NeoForge 1.21.1 pour capturer, transporter et relâcher n'importe quel mob ou villageois</text>
-<text x="62" y="177" font-size="21" font-weight="600" fill="#9aa7b6">avec toutes ses propriétés intactes. Il peut aussi transporter un coffre ou une boîte à outils</text>
-<text x="62" y="208" font-size="21" font-weight="600" fill="#9aa7b6">Create avec son contenu.</text>
+<text x="62" y="146" font-size="21" font-weight="600" fill="#9aa7b6">Un mod NeoForge 1.21.1 pour capturer, transporter et relâcher n'importe quel mob ou villageois avec</text>
+<text x="62" y="177" font-size="21" font-weight="600" fill="#9aa7b6">toutes ses propriétés intactes. Il peut aussi transporter un coffre ou une boîte à outils Create avec</text>
+<text x="62" y="208" font-size="21" font-weight="600" fill="#9aa7b6">son contenu.</text>
 <rect x="62" y="242" width="99" height="30" rx="15" fill="none" stroke="#202b38"/>
 <text class="mono" x="77" y="262" font-size="14" fill="#f0f6fc">neoforge</text>
 <rect x="171" y="242" width="107" height="30" rx="15" fill="none" stroke="#202b38"/>
