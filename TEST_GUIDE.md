@@ -2,7 +2,7 @@
 
 Ce dépôt est le dépôt de profil `MaitrePoisson/maitrepoisson` : son `README.md` (anglais) s'affiche en haut de la page `github.com/MaitrePoisson` une fois le dépôt **public** et poussé sur la branche principale. `README_FR.md` en est la traduction française. Il n'y a rien à lancer ni à installer pour les lire, et plus aucun emplacement à compléter : toutes les informations sont renseignées.
 
-Le seul lien des deux fichiers est la pastille de langue, en haut de la page (« Lire en français » dans `README.md`, « Read in English » dans `README_FR.md`). Le seul contact est le Discord `maitrepoisson`, donné en pastille et en texte copiable.
+Le seul lien des deux fichiers est la pastille de langue, en haut de la page (« French version » dans `README.md`, « Version anglaise » dans `README_FR.md`). Le seul contact est le Discord `maitrepoisson`, donné en pastille et en texte copiable.
 
 ## 1. Prévisualiser
 
@@ -25,7 +25,7 @@ GitHub › Settings › Appearance › Theme mode : tester **Light default** pui
 
 Le bouton est un lien relatif (`README_FR.md` / `README.md`). Sur la page d'un profil, GitHub résout les liens relatifs vers les fichiers du dépôt `maitrepoisson` (branche principale).
 
-1. Ouvrir `github.com/MaitrePoisson` : cliquer sur « Lire en français ». Le fichier `README_FR.md` du dépôt s'ouvre, avec la pastille « Read in English » en haut.
+1. Ouvrir `github.com/MaitrePoisson` : cliquer sur « French version ». Le fichier `README_FR.md` du dépôt s'ouvre, avec la pastille « Version anglaise » en haut.
 2. Cliquer sur cette pastille : `README.md` s'ouvre. Refaire le test depuis la page du dépôt `github.com/MaitrePoisson/maitrepoisson`.
 3. **Repli si la page du profil ne résout pas le lien** (page blanche ou 404) : remplacer la cible de la pastille par l'adresse absolue du fichier, par exemple `https://github.com/MaitrePoisson/maitrepoisson/blob/main/README_FR.md` (et l'équivalent dans `README_FR.md`). Ce lien devient alors externe : adapter en même temps la règle « un seul lien relatif » du lint `.athanor/scripts/lint-readme.mjs` si l'atelier est présent. Cette solution n'est pas appliquée par défaut, la demande interdisant tout lien externe.
 

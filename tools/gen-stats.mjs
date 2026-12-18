@@ -57,13 +57,13 @@ const MONTHS = {
 const T = {
   en: {
     overview: 'Overview', languages: 'Most used languages', streak: 'Consistency',
-    stars: 'Stars', commits: (y) => `Commits in ${y}`, prs: 'Pull requests', issues: 'Issues', contributedTo: 'Contributed to', rank: 'Rank',
+    stars: 'Stars', commits: (y) => `Commits in ${y}`, prs: 'Pull requests', issues: 'Issues', contributedTo: 'Repos contributed to', rank: 'Rank',
     total: 'Total contributions', current: 'Current streak', longest: 'Longest streak', days: (n) => (n === 1 ? 'day' : 'days'),
     updated: 'Updated', since: 'Since', day: (m, d) => `${m} ${d}`, full: (m, d, y) => `${m} ${d}, ${y}`, thousands: ',',
   },
   fr: {
     overview: "Vue d'ensemble", languages: 'Langages les plus utilisés', streak: 'Régularité',
-    stars: 'Étoiles', commits: (y) => `Commits en ${y}`, prs: 'Pull requests', issues: 'Tickets', contributedTo: 'Dépôts contribués', rank: 'Rang',
+    stars: 'Étoiles', commits: (y) => `Commits en ${y}`, prs: 'Pull requests', issues: 'Tickets', contributedTo: 'Dépôts contribués à', rank: 'Rang',
     total: 'Contributions au total', current: 'Série actuelle', longest: 'Plus longue série', days: (n) => (n <= 1 ? 'jour' : 'jours'),
     updated: 'Mis à jour le', since: 'Depuis le', day: (m, d) => `${d} ${m}`, full: (m, d, y) => `${d} ${m} ${y}`, thousands: '\u202f',
   },

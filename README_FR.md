@@ -116,7 +116,7 @@ En tant qu'étudiant en Master, voici les outils et technologies avec lesquels j
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats-banner-dark-fr.svg">
-    <img width="100%" src="assets/stats-banner-light-fr.svg" alt="Statistiques GitHub : contributions, langages et régularité, en direct depuis GitHub.">
+    <img width="100%" src="assets/stats-banner-light-fr.svg" alt="Statistiques GitHub : contributions, langages et régularité, instantané daté depuis GitHub.">
   </picture>
 </p>
 

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="24" viewBox="0 0 128 24" role="img" aria-label="Lire cette page en anglais">
-<style>.t{font-family:'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif;font-size:12px;font-weight:600;fill:#7d8aa0}</style>
-<rect x=".75" y=".75" width="126.5" height="22.5" rx="11.25" fill="none" stroke="#7d8aa0" stroke-opacity=".55" stroke-width="1.5"/>
+<style>.t{font-family:'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif;font-size:12px;font-weight:600;fill:#66758c}</style>
+<rect x=".75" y=".75" width="126.5" height="22.5" rx="11.25" fill="none" stroke="#66758c" stroke-opacity=".55" stroke-width="1.5"/>
 <text class="t" x="64" y="16" text-anchor="middle">Version anglaise</text>
 </svg>

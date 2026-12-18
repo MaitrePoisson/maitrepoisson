@@ -116,7 +116,7 @@ As a Master's student, here are the tools and technologies I work with, from cod
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats-banner-dark-en.svg">
-    <img width="100%" src="assets/stats-banner-light-en.svg" alt="GitHub Statistics: contributions, languages and consistency, live from GitHub.">
+    <img width="100%" src="assets/stats-banner-light-en.svg" alt="GitHub Statistics: contributions, languages and consistency, a dated snapshot from GitHub.">
   </picture>
 </p>
 

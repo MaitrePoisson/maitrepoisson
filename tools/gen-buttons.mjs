@@ -15,8 +15,8 @@ const BUTTONS = [
 // shortcut: largeur estimée à 8,4 px par caractère en 15 px gras ; revoir si un libellé long déborde.
 const width = ({ label, small }) => Math.round([...label].length * (small ? 6.4 : 8.4) + (small ? 26 : 48));
 const svg = (b) => { const { label, aria, fill, small } = b; const W = width(b); if (small) return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="24" viewBox="0 0 ${W} 24" role="img" aria-label="${aria}">
-<style>.t{font-family:'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif;font-size:12px;font-weight:600;fill:#7d8aa0}</style>
-<rect x=".75" y=".75" width="${W - 1.5}" height="22.5" rx="11.25" fill="none" stroke="#7d8aa0" stroke-opacity=".55" stroke-width="1.5"/>
+<style>.t{font-family:'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif;font-size:12px;font-weight:600;fill:#66758c}</style>
+<rect x=".75" y=".75" width="${W - 1.5}" height="22.5" rx="11.25" fill="none" stroke="#66758c" stroke-opacity=".55" stroke-width="1.5"/>
 <text class="t" x="${W / 2}" y="16" text-anchor="middle">${label}</text>
 </svg>
 `; return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${aria}">

@@ -31,7 +31,7 @@
 <text x="624.0" y="202" font-size="17" fill="#546273" font-weight="600">Tickets</text>
 <line x1="779.3" y1="128" x2="779.3" y2="208" stroke="#d0d9e4"/>
 <text x="803.3" y="172" font-size="46" font-weight="800" fill="url(#ttl)" letter-spacing="-1">1</text>
-<text x="803.3" y="202" font-size="17" fill="#546273" font-weight="600">Dépôts contribués</text>
+<text x="803.3" y="202" font-size="17" fill="#546273" font-weight="600">Dépôts contribués à</text>
 <line x1="958.7" y1="128" x2="958.7" y2="208" stroke="#d0d9e4"/>
 <text x="982.7" y="172" font-size="46" font-weight="800" fill="url(#ttl)" letter-spacing="-1">C</text>
 <text x="982.7" y="202" font-size="17" fill="#546273" font-weight="600">Rang</text>

@@ -32,8 +32,8 @@ function translate(src) {
 
 // Bannières de titre des statistiques 1200×200 : cadre commun de banner-frame.mjs.
 const STATS = {
-  en: { title: 'GitHub Statistics', legend: 'Contributions, languages and consistency, live from GitHub.' },
-  fr: { title: 'Statistiques GitHub', legend: 'Contributions, langages et régularité, en direct depuis GitHub.' },
+  en: { title: 'GitHub Statistics', legend: 'Contributions, languages and consistency, a dated snapshot from GitHub.' },
+  fr: { title: 'Statistiques GitHub', legend: 'Contributions, langages et régularité, instantané daté depuis GitHub.' },
 };
 const statsBanner = (p, t) => frame(p, { title: t.title, label: `${t.title}. ${t.legend}`, body: `<text class="mono" x="62" y="58" font-size="17" fill="${p.acc}">~/maitrepoisson <tspan fill="${p.sub}">$</tspan> <tspan fill="${p.ink}">stats</tspan></text>
 <text x="60" y="116" font-size="52" font-weight="800" fill="url(#ttl)" letter-spacing="-1">${t.title}</text>
