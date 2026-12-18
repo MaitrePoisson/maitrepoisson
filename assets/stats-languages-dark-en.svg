@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Most used languages. MaitrePoisson">
+<title>Most used languages</title>
+<style>text{font-family:'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,'SF Mono','Cascadia Code',Menlo,Consolas,monospace}.breathe{animation:breathe 5s ease-in-out infinite alternate}@keyframes breathe{from{opacity:.55}to{opacity:1}}</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0f14"/><stop offset="1" stop-color="#111923"/></linearGradient>
+<clipPath id="clip"><rect x=".5" y=".5" width="1199" height="239" rx="24"/></clipPath>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#1b2531"/></pattern>
+<radialGradient id="fadeG" cx="0.3" cy="0.4" r=".7"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<mask id="fade"><rect width="1200" height="240" fill="url(#fadeG)"/></mask>
+<radialGradient id="glow" cx="0.72" cy="1.05" r="0.7"><stop offset="0" stop-color="#5b8cff" stop-opacity="0.22"/><stop offset="1" stop-color="#5b8cff" stop-opacity="0"/></radialGradient>
+<linearGradient id="ttl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f0f6fc"/><stop offset="1" stop-color="#5b8cff"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="1199" height="239" rx="24" fill="url(#bg)" stroke="#202b38"/>
+<g clip-path="url(#clip)">
+<rect width="1200" height="240" fill="url(#dots)" mask="url(#fade)"/>
+<rect width="1200" height="240" fill="url(#glow)" class="breathe"/>
+</g>
+<text class="mono" x="62" y="52" font-size="15" fill="#7ce3c9">~/maitrepoisson <tspan fill="#9aa7b6">$</tspan> <tspan fill="#f0f6fc">stats --languages</tspan></text>
+<text class="mono" x="1138" y="52" font-size="14" fill="#9aa7b6" text-anchor="end">Updated Dec 18, 2026</text>
+<text x="60" y="100" font-size="34" font-weight="800" fill="url(#ttl)" letter-spacing="-.5">Most used languages</text>
+<clipPath id="barclip"><rect x="62" y="122" width="1076" height="14" rx="7"/></clipPath>
+<g clip-path="url(#barclip)"><rect x="62" y="122" width="1076" height="14" fill="#202b38"/>
+<rect x="62.0" y="122" width="560.0" height="14" fill="#b07219"/>
+<rect x="622.0" y="122" width="325.0" height="14" fill="#f1e05a"/>
+<rect x="946.9" y="122" width="117.4" height="14" fill="#dea584"/>
+<rect x="1064.3" y="122" width="50.0" height="14" fill="#4F5D95"/>
+<rect x="1114.3" y="122" width="12.6" height="14" fill="#c1d026"/>
+<rect x="1126.9" y="122" width="11.1" height="14" fill="#89e051"/>
+</g>
+<circle cx="69.0" cy="170" r="6" fill="#b07219"/>
+<text x="84.0" y="176" font-size="19" font-weight="700" fill="#f0f6fc">Java</text>
+<text class="mono" x="84.0" y="204" font-size="16" fill="#9aa7b6">52.0%</text>
+<circle cx="248.3" cy="170" r="6" fill="#f1e05a"/>
+<text x="263.3" y="176" font-size="19" font-weight="700" fill="#f0f6fc">JavaScript</text>
+<text class="mono" x="263.3" y="204" font-size="16" fill="#9aa7b6">30.2%</text>
+<circle cx="427.7" cy="170" r="6" fill="#dea584"/>
+<text x="442.7" y="176" font-size="19" font-weight="700" fill="#f0f6fc">Rust</text>
+<text class="mono" x="442.7" y="204" font-size="16" fill="#9aa7b6">10.9%</text>
+<circle cx="607.0" cy="170" r="6" fill="#4F5D95"/>
+<text x="622.0" y="176" font-size="19" font-weight="700" fill="#f0f6fc">PHP</text>
+<text class="mono" x="622.0" y="204" font-size="16" fill="#9aa7b6">4.7%</text>
+<circle cx="786.3" cy="170" r="6" fill="#c1d026"/>
+<text x="801.3" y="176" font-size="19" font-weight="700" fill="#f0f6fc">Twig</text>
+<text class="mono" x="801.3" y="204" font-size="16" fill="#9aa7b6">1.2%</text>
+<circle cx="965.7" cy="170" r="6" fill="#89e051"/>
+<text x="980.7" y="176" font-size="19" font-weight="700" fill="#f0f6fc">Shell</text>
+<text class="mono" x="980.7" y="204" font-size="16" fill="#9aa7b6">1.0%</text>
+</svg>
