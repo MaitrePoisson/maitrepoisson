@@ -17,10 +17,18 @@
 
 <br>
 
-J'adore le développement et je consacre une grande partie de mon temps à créer en **Lua**.
-J'aime aussi toucher à tout ce qui gravite autour : web, bases de données, infra, 3D et création de contenu.
+## À propos
 
-Je balance quelques trucs ici, et si ça peut vous aider, tant mieux ! Mes créations sont aussi sur [ma chaîne YouTube](https://youtube.com/@MaitrePoisson).
+Je m'appelle **Maitre Poisson**, ou plus exactement <À COMPLÉTER : nom de famille>. Je suis <À COMPLÉTER : métier ou poste actuel>.
+
+J'adore le développement et je consacre une grande partie de mon temps à créer en **Lua**. J'aime aussi explorer tout ce qui gravite autour : le web, les bases de données, l'infrastructure, la 3D et la création de contenu.
+
+<À COMPLÉTER : parcours en 2 ou 3 phrases>
+
+- **En ce moment** : <À COMPLÉTER : en ce moment, je travaille sur…>
+- **Hors code** : <À COMPLÉTER : centres d'intérêt hors code>
+
+Je partage ici quelques créations, et si elles peuvent vous aider, j'en serai ravi ! Vous les retrouverez aussi sur [ma chaîne YouTube](https://youtube.com/@MaitrePoisson).
 
 <br>
 
