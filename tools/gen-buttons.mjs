@@ -4,20 +4,21 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
-const W = 170, H = 44; // largeur fixe : texte centré, lisible sur fond clair comme sombre (blanc sur couleur, contraste >= 4,5)
+const H = 44; // pastilles texte seul, blanc sur couleur sobre (contraste >= 4,5), lisibles sur fond clair comme sombre
 const BUTTONS = [
-  { id: 'github', label: 'GitHub', aria: 'Mon profil GitHub', fill: '#3b6fe0' },
-  { id: 'email', label: 'E-mail', aria: 'Mon adresse e-mail', fill: '#0b7d69' },
-  { id: 'linkedin', label: 'LinkedIn', aria: 'Mon profil LinkedIn', fill: '#2f5fc4' },
-  { id: 'portfolio', label: 'Portfolio', aria: 'Mon portfolio', fill: '#4b5563' },
+  { id: 'discord', label: 'Discord · maitrepoisson', aria: 'Discord : maitrepoisson', fill: '#4a56b8' },
+  { id: 'lang-fr', label: 'Lire en français', aria: 'Lire cette page en français', fill: '#3b6fe0' },
+  { id: 'lang-en', label: 'Read in English', aria: 'Read this page in English', fill: '#3b6fe0' },
 ];
 
-const svg = ({ label, aria, fill }) => `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${aria}">
+// shortcut: largeur estimée à 8,4 px par caractère en 15 px gras ; revoir si un libellé long déborde.
+const width = (label) => Math.round([...label].length * 8.4 + 48);
+const svg = ({ label, aria, fill }) => { const W = width(label); return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${aria}">
 <style>.t{font-family:'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif;font-size:15px;font-weight:700;fill:#fff}</style>
 <rect width="${W}" height="${H}" rx="22" fill="${fill}"/>
 <text class="t" x="${W / 2}" y="27.5" text-anchor="middle">${label}</text>
 </svg>
-`;
+`; };
 
 const dir = join(dirname(fileURLToPath(import.meta.url)), '..', 'assets');
 const check = process.argv.includes('--check');
