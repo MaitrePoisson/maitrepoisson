@@ -122,19 +122,22 @@ En tant qu'étudiant en Master, voici les outils et technologies avec lesquels j
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=MaitrePoisson&show_icons=true&count_private=true&locale=fr&bg_color=160,0b0f14,111923&title_color=5b8cff&text_color=9aa7b6&icon_color=7ce3c9&border_color=202b38&border_radius=24">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api?username=MaitrePoisson&show_icons=true&count_private=true&locale=fr&bg_color=160,f7f9fc,eaf0f8&title_color=2c5be0&text_color=546273&icon_color=0e9f82&border_color=d0d9e4&border_radius=24" alt="Statistiques GitHub de MaitrePoisson : étoiles, commits, pull requests et issues">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=MaitrePoisson&include_all_commits=true&count_private=true&layout=compact&locale=fr&bg_color=160,0b0f14,111923&title_color=5b8cff&text_color=9aa7b6&icon_color=7ce3c9&border_color=202b38&border_radius=24">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaitrePoisson&include_all_commits=true&count_private=true&layout=compact&locale=fr&bg_color=160,f7f9fc,eaf0f8&title_color=2c5be0&text_color=546273&icon_color=0e9f82&border_color=d0d9e4&border_radius=24" alt="Langages les plus utilisés">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-overview-dark-fr.svg">
+    <img width="100%" src="assets/stats-overview-light-fr.svg" alt="Vue d'ensemble de MaitrePoisson sur GitHub : étoiles, commits, pull requests, tickets, dépôts contribués et rang.">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=MaitrePoisson&locale=fr&background=160,0b0f14,111923&border=202b38&ring=5b8cff&fire=7ce3c9&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=5b8cff&sideLabels=9aa7b6&dates=9aa7b6&stroke=202b38&hide_border=false&border_radius=24">
-    <img width="48%" src="https://streak-stats.demolab.com?user=MaitrePoisson&locale=fr&background=160,f7f9fc,eaf0f8&border=d0d9e4&ring=2c5be0&fire=0e9f82&currStreakNum=0f1722&sideNums=0f1722&currStreakLabel=2c5be0&sideLabels=546273&dates=546273&stroke=d0d9e4&hide_border=false&border_radius=24" alt="Série de contributions GitHub de MaitrePoisson : total, série actuelle et plus longue série">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-languages-dark-fr.svg">
+    <img width="100%" src="assets/stats-languages-light-fr.svg" alt="Langages les plus utilisés par MaitrePoisson, en barre de pourcentages avec les six premiers langages.">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-streak-dark-fr.svg">
+    <img width="100%" src="assets/stats-streak-light-fr.svg" alt="Régularité de MaitrePoisson : contributions au total, série actuelle et plus longue série.">
   </picture>
 </p>
 
