@@ -1,13 +1,13 @@
 <div align="center">
 
-<a href="README.md"><img src="assets/btn-lang-en.svg" height="44" alt="Read in English"></a>
-
-<br>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-v2-dark.svg">
   <img src="assets/header-v2-light.svg" width="100%" alt="MaitrePoisson : je crée en Lua, et autour.">
 </picture>
+
+<br>
+
+<a href="README.md"><img src="assets/btn-lang-en.svg" height="24" alt="Version anglaise"></a>
 
 </div>
 

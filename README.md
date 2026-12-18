@@ -1,13 +1,13 @@
 <div align="center">
 
-<a href="README_FR.md"><img src="assets/btn-lang-fr.svg" height="44" alt="Lire en français"></a>
-
-<br>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-v2-dark-en.svg">
   <img src="assets/header-v2-light-en.svg" width="100%" alt="MaitrePoisson: I build in Lua, and around it.">
 </picture>
+
+<br>
+
+<a href="README_FR.md"><img src="assets/btn-lang-fr.svg" height="24" alt="French version"></a>
 
 </div>
 
