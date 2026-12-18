@@ -9,6 +9,10 @@
 
 <a href="https://youtube.com/@MaitrePoisson"><img src="assets/btn-youtube.svg" height="44" alt="Ma chaîne YouTube"></a>
 
+<br>
+
+<b><a href="#à-propos">À propos</a> · <a href="#projets">Projets</a> · <a href="#stack">Stack</a> · <a href="#statistiques-github">Statistiques</a> · <a href="#contact--liens">Contact</a></b>
+
 </div>
 
 <br>
