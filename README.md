@@ -25,31 +25,38 @@ I share some of my creations here, and if they can help you, all the better!
 
 ## Projects
 
+A few of my public projects, from a web browser to Minecraft mods and a web application.
+
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <b>Guppy</b> <sub>· JavaScript</sub><br>
-      A lightweight, fast and privacy-focused desktop web browser built with Electron: low memory footprint, native ad blocking and distraction-free browsing.
+      <b>Guppy</b> <sub>· JavaScript · Desktop web browser</sub><br>
+      A lightweight, fast and privacy-focused desktop web browser built with Electron. Low memory footprint, native ad blocking and distraction-free browsing.<br>
+      <code>electron</code> <code>privacy</code> <code>adblocker</code> <code>lightweight</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b>SyncMod</b> <sub>· Java</sub><br>
-      A NeoForge 1.21.1 mod that syncs a player's <code>mods</code> folder with the one on a dedicated server, checking each jar with SHA-256.
+      <b>SyncMod</b> <sub>· Java · Minecraft mod</sub><br>
+      A NeoForge 1.21.1 mod that syncs a player's <code>mods</code> folder with the one on a dedicated server. Each jar is checked with SHA-256 before it is installed.<br>
+      <code>neoforge</code> <code>minecraft</code> <code>sha-256</code>
     </td>
     <td width="50%" valign="top">
-      <b>Realms-Res-Publica</b> <sub>· Java</sub><br>
-      A NeoForge 1.21.1 mod that turns Minecraft villagers into a living society.
+      <b>Realms-Res-Publica</b> <sub>· Java · Minecraft mod</sub><br>
+      A NeoForge 1.21.1 mod that turns Minecraft villagers into a living society. They take on seven roles and face crises such as famine or overpopulation.<br>
+      <code>neoforge</code> <code>minecraft</code> <code>villagers</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b>Pocket-Everything</b> <sub>· Java</sub><br>
-      A NeoForge 1.21.1 mod to capture, carry and release any mob or villager with all its properties intact.
+      <b>Pocket-Everything</b> <sub>· Java · Minecraft mod</sub><br>
+      A NeoForge 1.21.1 mod to capture, carry and release any mob or villager with all its properties intact. It can also carry a chest or a Create toolbox with its contents.<br>
+      <code>neoforge</code> <code>minecraft</code> <code>create</code>
     </td>
     <td width="50%" valign="top">
-      <b>notepro-bts</b> <sub>· PHP</sub><br>
-      A Symfony web application to manage grades, with professor and student roles.
+      <b>notepro-bts</b> <sub>· PHP · Web application</sub><br>
+      A Symfony web application to manage grades, with professor and student roles. It is built with Doctrine, Twig and Docker.<br>
+      <code>symfony</code> <code>doctrine</code> <code>twig</code> <code>docker</code>
     </td>
   </tr>
 </table>
