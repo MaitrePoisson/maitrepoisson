@@ -113,30 +113,35 @@ As a Master's student, here is what I use day to day and what I am still learnin
 
 ## GitHub Statistics
 
-An overview of my GitHub activity: contributions, most used languages and consistency.
-
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=MaitrePoisson&show_icons=true&hide_border=true&count_private=true&theme=transparent&locale=en&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api?username=MaitrePoisson&show_icons=true&hide_border=true&count_private=true&theme=transparent&locale=en&title_color=0969da&text_color=57606a&icon_color=0969da" alt="GitHub statistics of MaitrePoisson: stars, commits, pull requests and issues">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=MaitrePoisson&hide_border=true&include_all_commits=true&count_private=true&layout=compact&theme=transparent&locale=en&title_color=58a6ff&text_color=8b949e">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaitrePoisson&hide_border=true&include_all_commits=true&count_private=true&layout=compact&theme=transparent&locale=en&title_color=0969da&text_color=57606a" alt="Most used languages">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-banner-dark-en.svg">
+    <img width="100%" src="assets/stats-banner-light-en.svg" alt="GitHub Statistics: contributions, languages and consistency, live from GitHub.">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=MaitrePoisson&hide_border=true&theme=github-dark&locale=en">
-    <img width="48%" src="https://streak-stats.demolab.com?user=MaitrePoisson&hide_border=true&theme=default&locale=en" alt="GitHub contribution streak of MaitrePoisson: total, current streak and longest streak">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=MaitrePoisson&show_icons=true&count_private=true&locale=en&bg_color=160,0b0f14,111923&title_color=5b8cff&text_color=9aa7b6&icon_color=7ce3c9&border_color=202b38&border_radius=24">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api?username=MaitrePoisson&show_icons=true&count_private=true&locale=en&bg_color=160,f7f9fc,eaf0f8&title_color=2c5be0&text_color=546273&icon_color=0e9f82&border_color=d0d9e4&border_radius=24" alt="GitHub statistics of MaitrePoisson: stars, commits, pull requests and issues">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=MaitrePoisson&include_all_commits=true&count_private=true&layout=compact&locale=en&bg_color=160,0b0f14,111923&title_color=5b8cff&text_color=9aa7b6&icon_color=7ce3c9&border_color=202b38&border_radius=24">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaitrePoisson&include_all_commits=true&count_private=true&layout=compact&locale=en&bg_color=160,f7f9fc,eaf0f8&title_color=2c5be0&text_color=546273&icon_color=0e9f82&border_color=d0d9e4&border_radius=24" alt="Most used languages">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=MaitrePoisson&locale=en&background=160,0b0f14,111923&border=202b38&ring=5b8cff&fire=7ce3c9&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=5b8cff&sideLabels=9aa7b6&dates=9aa7b6&stroke=202b38&hide_border=false&border_radius=24">
+    <img width="48%" src="https://streak-stats.demolab.com?user=MaitrePoisson&locale=en&background=160,f7f9fc,eaf0f8&border=d0d9e4&ring=2c5be0&fire=0e9f82&currStreakNum=0f1722&sideNums=0f1722&currStreakLabel=2c5be0&sideLabels=546273&dates=546273&stroke=d0d9e4&hide_border=false&border_radius=24" alt="GitHub contribution streak of MaitrePoisson: total, current streak and longest streak">
   </picture>
 </p>
 
 <br>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=MaitrePoisson&color=0969da&style=flat-square&label=visitors" alt="Profile views">
+  <img src="https://komarev.com/ghpvc/?username=MaitrePoisson&color=0969da&style=flat-square&label=Views" alt="Profile views">
 </div>
 
 <br>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="Statistiques GitHub. Contributions, langages et régularité, en direct depuis GitHub.">
+<title>Statistiques GitHub</title>
+<style>text{font-family:'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,'SF Mono','Cascadia Code',Menlo,Consolas,monospace}.breathe{animation:breathe 5s ease-in-out infinite alternate}@keyframes breathe{from{opacity:.55}to{opacity:1}}</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0f14"/><stop offset="1" stop-color="#111923"/></linearGradient>
+<clipPath id="clip"><rect x=".5" y=".5" width="1199" height="199" rx="24"/></clipPath>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#1b2531"/></pattern>
+<radialGradient id="fadeG" cx="0.3" cy="0.4" r=".7"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<mask id="fade"><rect width="1200" height="200" fill="url(#fadeG)"/></mask>
+<radialGradient id="glow" cx="0.72" cy="1.05" r="0.7"><stop offset="0" stop-color="#5b8cff" stop-opacity="0.22"/><stop offset="1" stop-color="#5b8cff" stop-opacity="0"/></radialGradient>
+<linearGradient id="ttl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f0f6fc"/><stop offset="1" stop-color="#5b8cff"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="1199" height="199" rx="24" fill="url(#bg)" stroke="#202b38"/>
+<g clip-path="url(#clip)">
+<rect width="1200" height="200" fill="url(#dots)" mask="url(#fade)"/>
+<rect width="1200" height="200" fill="url(#glow)" class="breathe"/>
+</g>
+<text class="mono" x="62" y="58" font-size="17" fill="#7ce3c9">~/maitrepoisson <tspan fill="#9aa7b6">$</tspan> <tspan fill="#f0f6fc">stats</tspan></text>
+<text x="60" y="116" font-size="52" font-weight="800" fill="url(#ttl)" letter-spacing="-1">Statistiques GitHub</text>
+<text x="62" y="158" font-size="22" fill="#9aa7b6" font-weight="600">Contributions, langages et régularité, en direct depuis GitHub.</text>
+</svg>
