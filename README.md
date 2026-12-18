@@ -28,7 +28,7 @@ J'adore le développement et je consacre une grande partie de mon temps à crée
 - **En ce moment** : <À COMPLÉTER : en ce moment, je travaille sur…>
 - **Hors code** : <À COMPLÉTER : centres d'intérêt hors code>
 
-Je partage ici quelques créations, et si elles peuvent vous aider, j'en serai ravi ! Vous les retrouverez aussi sur [ma chaîne YouTube](https://youtube.com/@MaitrePoisson).
+Je partage ici quelques créations, et si elles peuvent vous aider, tant mieux ! Vous les retrouverez aussi sur [ma chaîne YouTube](https://youtube.com/@MaitrePoisson).
 
 <br>
 
@@ -68,7 +68,7 @@ Je partage ici quelques créations, et si elles peuvent vous aider, j'en serai r
 
 ## Stack
 
-Les langages, outils et technologies que j'utilise le plus souvent, du code à la création de contenu.
+Les langages, outils et technologies avec lesquels je travaille, du code à la création de contenu.
 
 <p align="center"><b>Langages et web</b></p>
 <p align="center">
@@ -81,20 +81,20 @@ Les langages, outils et technologies que j'utilise le plus souvent, du code à l
 <p align="center"><b>Bases de données et infra</b></p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,mariadb,wordpress,docker,aws,azure,gcp,arduino&perline=8&theme=dark">
-    <img src="https://skillicons.dev/icons?i=mysql,mariadb,wordpress,docker,aws,azure,gcp,arduino&perline=8&theme=light" alt="MySQL, MariaDB, WordPress, Docker, AWS, Azure, Google Cloud, Arduino">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,wordpress,docker,aws,azure,gcp,arduino&perline=7&theme=dark">
+    <img src="https://skillicons.dev/icons?i=mysql,wordpress,docker,aws,azure,gcp,arduino&perline=7&theme=light" alt="MySQL, WordPress, Docker, AWS, Azure, Google Cloud, Arduino">
   </picture>
 </p>
 
 <p align="center"><b>Création 3D et contenu</b></p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=unity,blender,ps,pr,gimp&perline=5&theme=dark">
-    <img src="https://skillicons.dev/icons?i=unity,blender,ps,pr,gimp&perline=5&theme=light" alt="Unity, Blender, Photoshop, Premiere Pro, GIMP">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=unity,blender,ps,pr&perline=4&theme=dark">
+    <img src="https://skillicons.dev/icons?i=unity,blender,ps,pr&perline=4&theme=light" alt="Unity, Blender, Photoshop, Premiere Pro">
   </picture>
 </p>
 
-<p align="center"><sub>Et aussi : OVH · Cisco · Canva · Tor</sub></p>
+<p align="center"><sub>Et aussi : MariaDB · GIMP · OVH · Cisco · Canva · Tor</sub></p>
 
 <br>
 
@@ -104,19 +104,19 @@ Un aperçu de mon activité sur GitHub : contributions, langages les plus utilis
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=MaitrePoisson&show_icons=true&hide_border=true&count_private=true&theme=transparent&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api?username=MaitrePoisson&show_icons=true&hide_border=true&count_private=true&theme=transparent&title_color=0969da&text_color=57606a&icon_color=0969da" alt="Statistiques GitHub de MaitrePoisson : étoiles, commits, demandes de fusion et tickets">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=MaitrePoisson&show_icons=true&hide_border=true&count_private=true&theme=transparent&locale=fr&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api?username=MaitrePoisson&show_icons=true&hide_border=true&count_private=true&theme=transparent&locale=fr&title_color=0969da&text_color=57606a&icon_color=0969da" alt="Statistiques GitHub de MaitrePoisson : étoiles, commits, demandes de fusion et tickets">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=MaitrePoisson&hide_border=true&include_all_commits=true&count_private=true&layout=compact&theme=transparent&title_color=58a6ff&text_color=8b949e">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaitrePoisson&hide_border=true&include_all_commits=true&count_private=true&layout=compact&theme=transparent&title_color=0969da&text_color=8b949e" alt="Langages les plus utilisés">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=MaitrePoisson&hide_border=true&include_all_commits=true&count_private=true&layout=compact&theme=transparent&locale=fr&title_color=58a6ff&text_color=8b949e">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaitrePoisson&hide_border=true&include_all_commits=true&count_private=true&layout=compact&theme=transparent&locale=fr&title_color=0969da&text_color=57606a" alt="Langages les plus utilisés">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=MaitrePoisson&hide_border=true&theme=github-dark">
-    <img width="48%" src="https://streak-stats.demolab.com?user=MaitrePoisson&hide_border=true&theme=default" alt="Série de contributions GitHub de MaitrePoisson : total, série actuelle et plus longue série">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=MaitrePoisson&hide_border=true&theme=github-dark&locale=fr">
+    <img width="48%" src="https://streak-stats.demolab.com?user=MaitrePoisson&hide_border=true&theme=default&locale=fr" alt="Série de contributions GitHub de MaitrePoisson : total, série actuelle et plus longue série">
   </picture>
 </p>
 
