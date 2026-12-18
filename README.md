@@ -65,7 +65,7 @@ A few of my public projects, from a web browser to Minecraft mods and a web appl
 
 ## Stack
 
-As a Master's student, here is what I use day to day and what I am still learning, from code to content creation.
+As a Master's student, here are the tools and technologies I work with, from code to content creation.
 
 <p align="center"><b>Languages</b><br><sub>Where I write most of my code, Lua first.</sub></p>
 <p align="center">
@@ -141,7 +141,7 @@ As a Master's student, here is what I use day to day and what I am still learnin
 <br>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=MaitrePoisson&color=0969da&style=flat-square&label=Views" alt="Profile views">
+  <img src="https://komarev.com/ghpvc/?username=MaitrePoisson&color=2c5be0&style=flat-square&label=Views" alt="Profile views">
 </div>
 
 <br>
@@ -154,7 +154,7 @@ A project, a question, an idea to share? Find me on Discord.
   <img src="assets/btn-discord.svg" height="44" alt="Discord: maitrepoisson">
 </p>
 
-<p align="center">Discord : <code>maitrepoisson</code></p>
+<p align="center">Discord: <code>maitrepoisson</code></p>
 
 <br>
 

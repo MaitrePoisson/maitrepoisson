@@ -6,7 +6,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-v2-dark.svg">
-  <img src="assets/header-v2-light.svg" width="100%" alt="MaitrePoisson : je crée des choses en Lua, et autour.">
+  <img src="assets/header-v2-light.svg" width="100%" alt="MaitrePoisson : je crée en Lua, et autour.">
 </picture>
 
 </div>
@@ -19,7 +19,7 @@ Je suis **Maitre Poisson**, étudiant en Master de développement.
 
 J'adore le développement et je consacre une grande partie de mon temps à créer en **Lua**. J'aime aussi explorer tout ce qui gravite autour : le web, les bases de données, l'infrastructure, la 3D et la création de contenu.
 
-Je partage quelques-unes de mes créations ici, et si elles peuvent vous aider, tant mieux !
+Je partage quelques-unes de mes créations ici, et si elles peuvent vous aider, tant mieux&nbsp;!
 
 <br>
 
@@ -65,7 +65,7 @@ Quelques-uns de mes projets publics, d'un navigateur web à des mods Minecraft e
 
 ## Stack
 
-En tant qu'étudiant en Master, voici ce que j'utilise au quotidien et ce que j'apprends encore, du code à la création de contenu.
+En tant qu'étudiant en Master, voici les outils et technologies avec lesquels je travaille, du code à la création de contenu.
 
 <p align="center"><b>Langages</b><br><sub>Là où j'écris le plus de code, Lua en tête.</sub></p>
 <p align="center">
@@ -107,7 +107,7 @@ En tant qu'étudiant en Master, voici ce que j'utilise au quotidien et ce que j'
   </picture>
 </p>
 
-<p align="center"><sub>Et aussi : MariaDB · GIMP · OVH · Cisco · Canva · Tor</sub></p>
+<p align="center"><sub>Et aussi&nbsp;: MariaDB · GIMP · OVH · Cisco · Canva · Tor</sub></p>
 
 <br>
 
@@ -141,21 +141,21 @@ En tant qu'étudiant en Master, voici ce que j'utilise au quotidien et ce que j'
 <br>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=MaitrePoisson&color=0969da&style=flat-square&label=Vues" alt="Vues du profil">
+  <img src="https://komarev.com/ghpvc/?username=MaitrePoisson&color=2c5be0&style=flat-square&label=Vues" alt="Vues du profil">
 </div>
 
 <br>
 
 ## Contact
 
-Un projet, une question, une idée à partager ? Retrouvez-moi sur Discord.
+Un projet, une question, une idée à partager&nbsp;? Retrouvez-moi sur Discord.
 
 <p align="center">
-  <img src="assets/btn-discord.svg" height="44" alt="Discord: maitrepoisson">
+  <img src="assets/btn-discord.svg" height="44" alt="Discord : maitrepoisson">
 </p>
 
-<p align="center">Discord : <code>maitrepoisson</code></p>
+<p align="center">Discord : <code>maitrepoisson</code></p>
 
 <br>
 
-<p align="center"><sub>Merci de votre visite !</sub></p>
+<p align="center"><sub>Merci de votre visite&nbsp;!</sub></p>
