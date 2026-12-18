@@ -98,8 +98,26 @@ Les langages, outils et technologies que j'utilise le plus souvent, du code à l
 
 <br>
 
+## Statistiques GitHub
+
+Un aperçu de mon activité sur GitHub : contributions, langages les plus utilisés et régularité.
+
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaitrePoisson&hide_border=true&include_all_commits=true&count_private=true&layout=compact&theme=transparent&title_color=0969da&text_color=8b949e" alt="Langages les plus utilisés">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=MaitrePoisson&show_icons=true&hide_border=true&count_private=true&theme=transparent&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api?username=MaitrePoisson&show_icons=true&hide_border=true&count_private=true&theme=transparent&title_color=0969da&text_color=57606a&icon_color=0969da" alt="Statistiques GitHub de MaitrePoisson : étoiles, commits, demandes de fusion et tickets">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=MaitrePoisson&hide_border=true&include_all_commits=true&count_private=true&layout=compact&theme=transparent&title_color=58a6ff&text_color=8b949e">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaitrePoisson&hide_border=true&include_all_commits=true&count_private=true&layout=compact&theme=transparent&title_color=0969da&text_color=8b949e" alt="Langages les plus utilisés">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=MaitrePoisson&hide_border=true&theme=github-dark">
+    <img width="48%" src="https://streak-stats.demolab.com?user=MaitrePoisson&hide_border=true&theme=default" alt="Série de contributions GitHub de MaitrePoisson : total, série actuelle et plus longue série">
+  </picture>
 </p>
 
 <br>
